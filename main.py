@@ -200,7 +200,7 @@ class correction:
             profile.update(
                 dtype=np.float32, blockxsize=100, blockysize=100, BIGTIFF="IF_SAFER"
             )
-            rasterTOA = self.input_raster.replace(".tif", f"_TOA.tif")
+            rasterTOA = self.input_raster.replace(".tif", "_TOA.tif")
             with rasterio.open(rasterTOA, "w", **profile) as dst:
                 windows = [window for _, window in dst.block_windows()]
                 for window in tqdm(windows, desc="大气表观反射率计算中..."):
@@ -534,7 +534,7 @@ if __name__ == "__main__":
     elif glob(join(appPath, "OTB-*-Win64")):
         otbPath = glob(join(appPath, "OTB-*-Win64"))[0]
     else:
-        logger.error(f"OTB is not found !")
+        logger.error("OTB is not found !")
         assert False, (
             f"OTB not found in:{appPath},\n please download from https://www.orfeo-toolbox.org"
         )

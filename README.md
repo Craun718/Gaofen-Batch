@@ -1,4 +1,5 @@
 <!-- markdownlint-disable MD033 -->
+<!-- markdownlint-disable MD060 -->
 # Gaofen Batch
 
 <img src="https://raw.githubusercontent.com/GenghisYoung233/Gaofen-Batch/main/assets/app_icon.png" alt="logo" align="left" height="100"/>
